@@ -82,6 +82,8 @@ uvicorn main:app --reload
 ### 4. 외부 접속 터널링 (선택 사항, 새 터미널에서 실행)
 
 ```bash
+winget install Ngrok.Ngrok
+ngrok config add-authtoken 본인의_토큰
 ngrok http --domain=endpoint-semifinal-lasso.ngrok-free.dev 8000
 
 ```
