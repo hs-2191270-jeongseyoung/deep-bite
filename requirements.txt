@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn[standard]
+pandas
+numpy
+torch
+pyproj
+transformers
+scikit-learn
+geopandas
